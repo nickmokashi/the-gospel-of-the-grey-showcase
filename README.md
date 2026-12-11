@@ -54,7 +54,7 @@ Every ruling goes into a decision log, and every symbol the book leans on is tra
 
 ## Where it stands
 
-About **97,000 words of prose are approved clean**, with **93 plates**: the opening, the threshold, all seven levels of hell, the Intermission, and the first five levels of heaven. The rest of the heavens and the Final Return are still to come.
+About **108,000 words of prose are approved clean**, with **102 plates**: the opening, the threshold, all seven levels of hell, the Intermission, and the first six levels of heaven. The last level of heaven and the Final Return are still to come.
 
 A build script sets the approved chapters and plates into a full-colour 7 x 10 book, and a compressed copy goes to a Kindle Scribe for reading and marking up after every finished chapter.
 
