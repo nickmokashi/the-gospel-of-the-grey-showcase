@@ -19,7 +19,7 @@ It begins at Source and ends at Source. Between the two runs a mirrored road.
 * **Seven levels of hell.** Seven distortions: divine energies bent downward through fear, hunger, separation, forgetting, false light and wounded embodiment. Each is tied to one of the seven energy centres, from the root to the crown.
 * **The Intermission.** Earth, the middle. Unnumbered and not one of the fourteen levels: the balance point, the turning chamber.
 * **Seven levels of heaven.** The same seven energies, healed. Every hell chapter has a mirror in a heaven chapter.
-* **The Final Return.** Back to Source, outside the ladder, carrying the body, the scars, the hunger and the memory home.
+* ***Return.*** The closing piece, outside the ladder, answering the opening.
 
 The book holds symbolic, psychological, mystical, practical and energetic meanings together without forcing one answer, and it does not claim every image or vision as literal. A scene does not have to have literally happened to be true.
 
@@ -54,7 +54,7 @@ Every ruling goes into a decision log, and every symbol the book leans on is tra
 
 ## Where it stands
 
-About **108,000 words of prose are approved clean**, with **102 plates**: the opening, the threshold, all seven levels of hell, the Intermission, and the first six levels of heaven. The last level of heaven and the Final Return are still to come.
+**The story is complete.** About **119,000 words of prose are approved clean**, with **112 plates**: the opening, the threshold, all seven levels of hell, the Intermission, all seven levels of heaven, and *Return*, the closing piece. What remains is the author's own closing pages and the work of getting the book ready to publish.
 
 A build script sets the approved chapters and plates into a full-colour 7 x 10 book, and a compressed copy goes to a Kindle Scribe for reading and marking up after every finished chapter.
 
